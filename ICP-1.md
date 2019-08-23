@@ -23,6 +23,8 @@ Visualizing the last 10 lines of the merged data set---`hdfs dfs -cat /hadoopfil
 
 Step-4 : Creating a new textfile "Icpii.txt" and loading it into hdfs --- `hdfs dfs copyFromlocal Desktop/Icpii.txt /hadoopfiles/`   
 
-Step-5 : Appending all the three files in hdfs  and store them in a newfile "output1.txt" ---` hdfs dfs  -cat /hadoopfiles/*/|hdfs dfs -put - /hadoopfiles/output1.txt`  
+Step-5 : Appending all the three files in hdfs  and store them in a newfile "output1.txt" ---` hdfs dfs  -cat /hadoopfiles/*/|hdfs dfs -put - /hadoopfiles/output1.txt` 
+
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP1/SCREENSHOT/image.png) 
 
 
