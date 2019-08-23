@@ -13,6 +13,8 @@ Copying the  word_list from local desktop to hdfs -- `hdfs dfs -copyFromlocal /D
 
 Appending the word_list file to shakespeare file and storing the result in outputfile --`hdfs dfs -cat /hadoopfiles/shakespeare.txt /hadoopfiles/word_list.txt|hdfs dfs -put -/hadoopfiles/output.txt`   
 
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/raw/master/ICP1/SCREENSHOT/image%20(1).png)
+
 Step-2 : Visualizing the files with hue  
 
 Step-3 : Visualizing the first 10 lines of merged data set ---`hdfs dfs -cat /hadoopfiles/output.txt| head -10`   
