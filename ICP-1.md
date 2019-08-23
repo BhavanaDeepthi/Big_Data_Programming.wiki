@@ -13,3 +13,14 @@ Copying the  word_list from local desktop to hdfs -- `hdfs dfs -copyFromlocal /D
 
 Appending the word_list file to shakespeare file and storing the result in outputfile --`hdfs dfs -cat /hadoopfiles/shakespeare.txt /hadoopfiles/word_list.txt|hdfs dfs -put -/hadoopfiles/output.txt`   
 
+Step-2 : Visualizing the files with hue  
+
+Step-3 : Visualizing the first 10 lines of merged data set ---`hdfs dfs -cat /hadoopfiles/output.txt| head -10`   
+
+Visualizing the last 10 lines of the merged data set---`hdfs dfs -cat /hadoopfiles/output.txt| tail -10`   
+
+Step-4 : Creating a new textfile "Icpii.txt" and loading it into hdfs --- `hdfs dfs copyFromlocal Desktop/Icpii.txt /hadoopfiles/`   
+
+Step-5 : Appending all the three files in hdfs  and store them in a newfile "output1.txt" ---` hdfs dfs  -cat /hadoopfiles/*/|hdfs dfs -put - /hadoopfiles/output1.txt`  
+
+
