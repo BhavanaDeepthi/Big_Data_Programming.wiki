@@ -1,4 +1,4 @@
-Github link : 
+Github link : https://github.com/BhavanaDeepthi/Big_Data_Programming/tree/master/ICP2/Screenshots
 ### Use Case-1 : Finding the word count for the given input using MapReduce
 * Input file is loaded from local file system to hdfs to perform Map Reduce tasks.
 * Mapper takes the input data and breaks down into tuples (Key, Value pair). The input key value pair of Mapper is of type Object and Text and output key value pairs is of type Text and IntWritable. 
