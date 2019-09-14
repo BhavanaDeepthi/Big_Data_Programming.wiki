@@ -30,6 +30,8 @@ we have two phase classes that are the mapper and reduce classes and one main cl
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_08_14.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_08_32.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_08_43.png)
+
+## CLOUDERA:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_10_49.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_11_25.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20HUE/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_09_09_2019_20_12_14.png)
