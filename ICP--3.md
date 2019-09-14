@@ -2,7 +2,7 @@
 ### Class ID : 20
 
 
-
+To create a Map-Reduce program for matrix multiplication
 
 Code Screenshots
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP3/SCREENSHOTS%20IN%20JAVA/code1.PNG?raw=true)
