@@ -19,6 +19,7 @@
 
 ### Question-2:-
 ## i)Using the dataset list the total number of medals won by each country in swimming?
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_answerforvi.PNG)
 
 
 
@@ -32,7 +33,8 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/moviesloading.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/moviesoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/moviestable.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_answerforvi.PNG)
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_i.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
