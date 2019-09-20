@@ -3,7 +3,7 @@
 
 ### GITHUB LINK:-https://github.com/BhavanaDeepthi/Big_Data_Programming/tree/master/ICP4/icp4
 
-## Question-1:-
+### Question-1:-
 ## i)In real life what is the total amount of petrol in volume sold by every distributor?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query3.PNG)
 
@@ -15,6 +15,11 @@
 
 ## iv)List all distributors who have this difference ,along with the year and the difference which they have in that year?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query5.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query6_i.PNG)
+
+### Question-2:-
+## i)Using the dataset list the total number of medals won by each country in swimming?
+
 
 
 
@@ -45,7 +50,7 @@
 
 
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query6_i.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query6_ii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query6_iii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query6_iv.PNG)
