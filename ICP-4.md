@@ -7,10 +7,12 @@
 ## i)In real life what is the total amount of petrol in volume sold by every distributor?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query3.PNG)
 
-
 ## ii)What are top 10 distributor ID's for selling petrol and also display the amount of petrol sold in volume by them individually?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query3_i.PNG)
+
+## iii)Find real life 10 distributor name who sold petrol in the least amount?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query4.PNG)
+
 
 
 
