@@ -25,6 +25,9 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
 
+## iii)Find the total number of medals each country won dsiplay the name along with total medals?
+
+
 
 
 
