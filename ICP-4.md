@@ -5,7 +5,8 @@
 
 ## Question-1:-
 ## i)In real life what is the total amount of petrol in volume sold by every distributor?
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/petrol%20table%20and%20storing.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/petrol_groupby.PNG)
+
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/actionquery.PNG)
@@ -28,8 +29,8 @@
 
 
 
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/petrol%20table%20and%20storing.PNG)
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/petrol_groupby.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query3_i.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/query4.PNG)
