@@ -21,6 +21,10 @@
 ## i)Using the dataset list the total number of medals won by each country in swimming?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_i.PNG)
 
+## ii)Display real life number of medals india won year wise.Select year,SUM(total) from olympic where country="india" GROUPBY year 
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ii.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
+
 
 
 
@@ -38,8 +42,7 @@
 
 
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ii.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ivPNG.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_outputforii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_v.PNG)
