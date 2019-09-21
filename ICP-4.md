@@ -31,6 +31,10 @@
 ## iv)Find the real life number of gold medals each country won.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ivPNG.PNG)
 
+## v)Which country gold medals for Shooting,year wise classification?
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_vi.PNG)
+
+
 
 
 
@@ -55,7 +59,7 @@
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_outputforii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_v.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_vi.PNG)
+
 
 
 
