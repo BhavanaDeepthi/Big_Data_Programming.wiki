@@ -46,6 +46,10 @@
 ## ii)For movies table :List all movies with genre of movie is "Action" and "Drama".
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/drama%20and%20action.PNG)
 
+## iii)For Ratings table :List movie_id's of all movies with rating equal to 5.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_iv.PNG)
+ 
+
 
 
 
@@ -97,7 +101,7 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_i.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_ii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_iiioutput.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_iv.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_ivoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/users_vii.PNG)
 
