@@ -39,9 +39,14 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/moviestable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/ratingstable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/userstable.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/usersload%20data.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/loadingratings.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/moviesloading.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/loadingratings.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/usersload%20data.PNG)
+
+## ii)For movies table :List all movies with genre of movie is "Action" and Drama.
+
+
+
 
 
 
