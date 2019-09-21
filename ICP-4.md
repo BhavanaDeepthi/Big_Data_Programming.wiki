@@ -43,7 +43,8 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/loadingratings.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/usersload%20data.PNG)
 
-## ii)For movies table :List all movies with genre of movie is "Action" and Drama.
+## ii)For movies table :List all movies with genre of movie is "Action" and "Drama".
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/drama%20and%20action.PNG)
 
 
 
