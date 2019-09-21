@@ -26,6 +26,11 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
 
 ## iii)Find the total number of medals each country won dsiplay the name along with total medals?
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_iii.PNG)
+
+## iv)Find the real life number of gold medals each country won.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ivPNG.PNG)
+
 
 
 
@@ -47,7 +52,7 @@
 
 
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_ivPNG.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_outputforii.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_v.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP4/icp4/olympic_vi.PNG)
