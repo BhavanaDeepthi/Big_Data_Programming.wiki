@@ -7,16 +7,17 @@
 ## I)starting with mysql server--
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterimport.PNG)
 
-II)Create the databases and list the databases
+## II)Create the databases and list the databases
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/databasesandnewicp5.PNG)
 
-
+## III)create table and insert the values in the talbe
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/createtable.PNG)
 
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/catcommand.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/createtable.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
