@@ -2,13 +2,20 @@
 ## Classid:-16
 ## Github link:-https://github.com/BhavanaDeepthi/Big_Data_Programming/tree/master/ICP5
 
+### Screenshots:-
 
+## I)starting with mysql server--
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterimport.PNG)
+
+II)Create the databases and list the databases
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
+
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/catcommand.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/createtable.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/databaseconnection.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/databasesandnewicp5.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/exportcommandfor%20queston3.PNG)
