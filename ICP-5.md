@@ -13,9 +13,11 @@
 ## III)create table and insert the values in the table
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/createtable.PNG)
 
-## Import the table to hadoop using sqoop
+## Import the table to hadoop using sqoop and importing to a target directory
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/import.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/import2.PNG)
+
+
 
 
 
