@@ -31,12 +31,19 @@
 
 ## create a stock table in mysql and export the hive table to mysql using sqoop.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
-
-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3limit10.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/secondimport.PNG)
 
 ## wordcount
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
+
+## Identifying patterns
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/valless12.PNG)
+
+
+
+
 
 
 
@@ -62,12 +69,10 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_i.PNG)
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3limit10.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/secondimport.PNG)
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstableoutput.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/valless12.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
