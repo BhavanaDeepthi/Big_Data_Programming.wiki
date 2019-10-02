@@ -44,44 +44,22 @@
 ## Top 10 volumes of IBM stocks
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
 
-To identify stock with the maximum volume (val5) and show it's adjusted closing price (val6),closing price(val4)
+## To identify stock with the maximum volume (val5) and show it's adjusted closing price (val6),closing price(val4)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Identifying given input using  regular expression 
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/symbols.PNG)
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_ii.PNG)
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/exportcommandfor%20queston3.PNG)
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/hivetables.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/lastcommand.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/newtable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/outputforless12PNG.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_i.PNG)
-
-
-
-
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstableoutput.PNG)
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
