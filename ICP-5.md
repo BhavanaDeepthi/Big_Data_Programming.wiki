@@ -44,6 +44,9 @@
 ## Top 10 volumes of IBM stocks
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
 
+To identify stock with the maximum volume (val5) and show it's adjusted closing price (val6),closing price(val4)
+
+
 
 
 
