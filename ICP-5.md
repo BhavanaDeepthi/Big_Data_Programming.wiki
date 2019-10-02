@@ -27,16 +27,14 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
 ## Took the stocks data and created  a table  and loaded  data into the table.
-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
 
 ## create a stock table in mysql and export the hive table to mysql using sqoop.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_ii.PNG)
 
-## Statistics
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
-
 ## wordcount
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
 
 
@@ -53,7 +51,9 @@
 
 
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
+
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/exportcommandfor%20queston3.PNG)
