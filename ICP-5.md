@@ -20,6 +20,17 @@
 ## Verifying the import directory
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/catcommand.PNG)
 
+## mysql table for employee
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/createtable.PNG)
+
+## visualization in hue
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
+
+Download the hql script and modify it accordingly. Hql file in the source file
+
+
+
+
 
 
 
