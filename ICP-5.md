@@ -41,6 +41,12 @@
 ## Identifying patterns
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/valless12.PNG)
 
+## Top 10 volumes of IBM stocks
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
+
+
+
+
 
 
 
@@ -68,7 +74,7 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_i.PNG)
 
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
+
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
