@@ -26,7 +26,8 @@
 ## visualization in hue
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
-Download the hql script and modify it accordingly. Hql file in the source file
+## Took the stocks data and created  a table  and loaded  data into the table.
+
 
 
 
@@ -37,18 +38,11 @@ Download the hql script and modify it accordingly. Hql file in the source file
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
-
-
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/exportcommandfor%20queston3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/hivetables.PNG)
-
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/lastcommand.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/newtable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/outputforless12PNG.PNG)
