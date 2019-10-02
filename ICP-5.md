@@ -27,6 +27,17 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
 ## Took the stocks data and created  a table  and loaded  data into the table.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
+
+## create a stock table in mysql and export the hive table to mysql using sqoop.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_ii.PNG)
+
+## Statistics
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
+
+
+
 
 
 
@@ -48,13 +59,13 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/outputforless12PNG.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_i.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_ii.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3desc.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3limit10.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/secondimport.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
+
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstableoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/valless12.PNG)
 
