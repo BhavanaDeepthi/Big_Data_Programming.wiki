@@ -17,13 +17,16 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/import.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/import2.PNG)
 
+## Verifying the import directory
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/catcommand.PNG)
+
 
 
 
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/afterstat.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/catcommand.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/aftersatoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
 
