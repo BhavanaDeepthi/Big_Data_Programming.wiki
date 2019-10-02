@@ -30,7 +30,7 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
 
 ## create a stock table in mysql and export the hive table to mysql using sqoop.
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
 
 ## wordcount
@@ -43,30 +43,16 @@
 
 
 
+
+
+
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/question3_ii.PNG)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/export.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/exportcommandfor%20queston3.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/hivetables.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/lastcommand.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/newtable.PNG)
@@ -79,7 +65,7 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/secondimport.PNG)
 
 
-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstableoutput.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/valless12.PNG)
 
