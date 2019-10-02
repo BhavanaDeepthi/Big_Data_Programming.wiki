@@ -27,7 +27,7 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/firstpartview%20inhue.PNG)
 
 ## Took the stocks data and created  a table  and loaded  data into the table.
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
+
 
 ## create a stock table in mysql and export the hive table to mysql using sqoop.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/sql.PNG)
@@ -35,6 +35,11 @@
 
 ## Statistics
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/staticsinhive.PNG)
+
+## wordcount
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP5/userstable.PNG)
+
+
 
 
 
