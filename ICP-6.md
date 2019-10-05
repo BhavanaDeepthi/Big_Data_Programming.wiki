@@ -27,3 +27,4 @@ solrctl collection --reload films Schema images:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/third.PNG)
 
 
+
