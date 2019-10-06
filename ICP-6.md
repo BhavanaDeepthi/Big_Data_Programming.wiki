@@ -18,7 +18,10 @@ solrctl collection --reload films Schema images:-
 Films Schema - Changes required and reload option required
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/three.PNG)
 
+**
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/first.PNG)
 
+### Question 1:-
 ## Execute 5 queries on the film dataset
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question1_i.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question1_ii.PNG)
@@ -26,24 +29,31 @@ Films Schema - Changes required and reload option required
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question1_iv.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question1_v.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question1_vii.PNG)
-
-
-
-
-
-
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/fifth.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/filimsinsolar.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/first.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/fourth.PNG)
 
+
+### Question 2:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2_i.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2_ii.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2new_iPNG.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2_ivnewforgot.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2_v.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/question2new_iPNG.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/second.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/third.PNG)
+
+## Extra queries
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/fifth.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP6/fourth.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
