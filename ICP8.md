@@ -36,6 +36,11 @@ Every manager is allocated with the employee and then grouped the result in the 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manageroutput1.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manageroutput2.PNG)
 
+## Secondary sorting:-
+Secondary sorting in spark is the technique that allows for ordering by the value in the reduce phase of a Map-reduce job.
+Having the results sorted by day and time as well as userid will help to spot user trends.The additional ordering by day and time is an example of secondary sorting.
+ 
+
 
 
 
