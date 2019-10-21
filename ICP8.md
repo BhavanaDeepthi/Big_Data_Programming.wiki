@@ -29,13 +29,17 @@ Inverted index is a data structure used to create full text search.Each text is 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/shakespehere2.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/shakessphereoutput.PNG)
 
-
-
-
+## Grouping with managers:-
+Every manager is allocated with the employee and then grouped the result in the output.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manager1.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manager2.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manageroutput1.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/manageroutput2.PNG)
+
+
+
+
+
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/output2last.PNG)
 
