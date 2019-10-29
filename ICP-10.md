@@ -1,0 +1,31 @@
+### NAME:-BHAVANA DEEPTHI KOTA
+### CLASS ID:-16
+### GITHUB LINK:-https://github.com/BhavanaDeepthi/Big_Data_Programming/tree/master/ICP10
+
+
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/dataset.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/duplicate.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/first%20code.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/fourth.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/join.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/max%20and%20average.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output1.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output2.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output3.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/bonus.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/bonusoutput.PNG)
