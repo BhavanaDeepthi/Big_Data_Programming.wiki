@@ -16,7 +16,9 @@ Apache Spark is a cluster computing system.Spark provides high-level API's in Sc
 ## WORD COUNT:--
 word count is all about counting from the values in the input test file and to write that into the output directory.
 # Input:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP8/first%20sample%20input.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/first%20sample%20input.PNG)
+
 # Output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/one.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/MODULE1-ICP1/firstoutputsample.PNG)
