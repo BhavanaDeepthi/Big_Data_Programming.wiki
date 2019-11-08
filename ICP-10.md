@@ -16,6 +16,9 @@ Below is the screenshots where there are no duplicates
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output3.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output4.PNG)
 
+Apply union operation on the dataset and order the output by country Name alphabetically.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/second.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/fourth.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
@@ -30,7 +33,7 @@ Below is the screenshots where there are no duplicates
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output7.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output8.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output9.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/second.PNG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/third.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/bonus.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/bonusoutput.PNG)
