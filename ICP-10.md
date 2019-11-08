@@ -29,7 +29,7 @@ Union operation output:-
 Use groupby Query based on treatment
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
 
-output:-
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output5.PNG)
 
 
