@@ -9,9 +9,12 @@
 **Output folder screenshot for the file.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/dataset.PNG)
 
+Check for duplicate records in the dataset.
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/duplicate.PNG)
+
+
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/duplicate.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/fourth.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/join.PNG)
