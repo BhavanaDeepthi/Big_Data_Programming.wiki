@@ -3,6 +3,10 @@
 ### GITHUB LINK:-https://github.com/BhavanaDeepthi/Big_Data_Programming/tree/master/ICP10
 
 
+1.Import the dataset and create data frames directly on import.
+
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/dataset.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/duplicate.PNG)
