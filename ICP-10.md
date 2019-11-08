@@ -19,13 +19,17 @@ Below is the screenshots where there are no duplicates
 Apply union operation on the dataset and order the output by country Name alphabetically.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/second.PNG)
 
+Output:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output1.PNG)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output2.PNG)
+
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/fourth.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/join.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/max%20and%20average.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output1.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output2.PNG)
+
 
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output5.PNG)
