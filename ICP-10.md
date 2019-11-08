@@ -23,10 +23,15 @@ Output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output1.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output2.PNG)
 
+Union operation output:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/output3.PNG)
+
+Use groupby Query based on treatment
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
+
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/13throw.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/fourth.PNG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/groupquery.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/join.PNG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP10/DOCUMENTATION/max%20and%20average.PNG)
 
