@@ -50,15 +50,19 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.9%20OUTPUT.png)
 
 ## Bonus:-
+## i)Vertex degree
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus1.input.PNG)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus1.output.PNG)
-
+## ii)What are the most common destinations in the dataset from location to location?
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus2.input.PNG)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/Bonus%202%20output.png)
-
-
+## iii)What is the station with the highest ratio of in degrees but fewest out degrees? As in, what station acts as almost a pure trip sink? A station where trips end at but rarely start from.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus3.input.PNG)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/Bonus%203%20output.png)
-
+## iv)Save graphs generated to a file.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus4.input.PNG)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/bonus4.output.PNG)
