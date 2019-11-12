@@ -4,7 +4,7 @@
 
 
 ## Question1:-Spark Streaming using logfile.
-Code:-
+## Code:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/1/Log_file_Gen_code.JPG)
 ## wordcount:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/1/word_count_from_each_logFile_code.JPG)
