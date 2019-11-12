@@ -19,10 +19,14 @@ Code:-
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/code_word_count.JPG)
 
-## output:-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_word_count_automatic_from_socket.JPG)
+## output:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_1.JPG)
+
+## Code for tcp socket:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_word_count_automatic_from_socket.JPG)
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/code_word_count_automatic_from_socket_listen.JPG)
-![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_1.JPG)
+
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_socket_listen.JPG)
 
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/socket_listen_code_file_stream.JPG)
