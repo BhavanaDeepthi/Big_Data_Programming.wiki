@@ -26,18 +26,14 @@ Code:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/code_word_count_automatic_from_socket_listen.JPG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/socket_listen_code_file_stream.JPG)
 
-ouyput:-
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_word_count_automatic_from_socket.JPG)
-
-
-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/output_socket_listen.JPG)
 
 
-
-
-
-
+### Question3:-Spark streaming for character Frequency using tcp socket.
+## code:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/3/char_freq_code.JPG)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/3/output_1.JPG)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/3/output_2.JPG)
