@@ -16,7 +16,7 @@
 
 
 ### Question2:-Write a spark wordcount programme of spark streaming received from a data server listening on a tcp socket.
-
+## code:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP11/Documentation/2/code_word_count.JPG)
 
 ## output:-
