@@ -5,30 +5,48 @@
 ### part-1:-
 ## Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/icp5.1.png)
-2.Concatenate chunks into list and convert to DataFrame
+## 2.Concatenate chunks into list and convert to DataFrame.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.2.png)
-
+## Output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP5.2%20OUTPUT.png)
+## Remove duplicates.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP5.3.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.3%20OUTPUT.png)
+## 4.Name columns.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP5.4.1.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4.2.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4%20OUTPUT.png)
+## 5.Output DataFrame.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP5.4.1.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4.2.png)
+## Ouput:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4%20OUTPUT.png)
+## 6.Create vertices.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP5.4.1.png)
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4.2.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.4%20OUTPUT.png)
+## 7.show some vertices.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.5.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.5%20Output.png)
+## 8.Show some edges.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.6.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.6%20OUTPUT.png)
+## 9.Vertex in-Degree
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.7.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.7%20OUTPUT.png)
+## 10.Vertex out-Degree
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.8.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.8%20OUTPUT.png)
+## 11.Apply the motif findings.
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.9.png)
+## output:-
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/ICP12/Documentation/ICP%205.9%20OUTPUT.png)
 
 
