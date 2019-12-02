@@ -65,10 +65,16 @@ The goal of the GraphX project is to unify graph-parallel and data-parallel comp
 GraphX library provides graph operators like subgraph, joinVertices, and aggregateMessages to transform the graph data. It provides several ways of building a graph from a collection of vertices and edges in an RDD or on disk. GraphX also includes a number of graph algorithms and builders to perform graph analytics tasks.
 
 ### Work contribution:-
-## Madhuri:-4 queries and 1 RDD query for Task 2 , mapper code for facebook mutual friends and its corresponding mapper output for Task 1, socket listening program for twitter word count for Task 3.
 
-## Bhavana Deepthi Kota:-3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, twitter word count program and the developer access keys for Task 3.
-## Bhargavi Sai poojitha:-3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, socket listening program for twitter word count for Task 3.
+## Madhuri:-
+4 queries and 1 RDD query for Task 2 , mapper code for facebook mutual friends and its corresponding mapper output for Task 1, socket listening program for twitter word count for Task 3.
 
-## Task 4:-Equally contributed by all the members in the team.
+## Bhavana Deepthi Kota:-
+3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, twitter word count program and the developer access keys for Task 3.
+
+## Bhargavi Sai poojitha:-
+3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, socket listening program for twitter word count for Task 3.
+
+## Task 4:-
+Equally contributed by all the members in the team.
 
