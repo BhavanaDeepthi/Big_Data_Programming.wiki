@@ -46,6 +46,16 @@
 ![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/t2%20output11.png)
 
 
+## Task 3 :
+## Aim : Perform Word-Count on Twitter Streaming Data using Spark.
+## Input:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/3-1.png)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/3-2.png)
+## output:-
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/3%20output1.png)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/3%20output2.png)
+![](https://github.com/BhavanaDeepthi/Big_Data_Programming/blob/master/Lab2/Documentation/3%20output3.png)
+
 ## Task 4:-
 ## Aim : 
 ## 1. Perform Page Rank
